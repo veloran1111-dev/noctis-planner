@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090a12">
+<link rel="manifest" href="./manifest.json">
+    <title>Noctis Planner</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+    </head>
+
+<body>
+
+    <main class="app">
+
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>NOCTIS</span>
+            </div>
+            <span class="version">PLANNER 1.0</span>
+        </header>
+
+        <section class="hero">
+            <p class="eyebrow">YOUR PERSONAL SPACE</p>
+            <h1>Welcome back<span class="accent">.</span></h1>
+            <p id="currentDate" class="date">Loading date...</p>
+        </section>
+
+        <section class="overview panel">
+            <p class="eyebrow">YOUR DAILY OVERVIEW</p>
+
+            <div class="progress-heading">
+                <h2>Today's Progress</h2>
+                <span id="progressPercent">0%</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+
+            <p id="progressText" class="muted">0 of 0 completed</p>
+        </section>
+
+        <section class="tasks-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STAY FOCUSED</p>
+                    <h2>My Tasks</h2>
+                </div>
+                <span class="task-symbol">✧</span>
+            </div>
+
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    maxlength="100"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="add-button">
+                    + Add Task
+                </button>
+              <label for="taskDueDate">Due date</label>
+<input type="date" id="taskDueDate">
+            </form>
+
+            <div id="taskList" class="task-list"></div>
+
+            <div id="emptyState" class="empty-state">
+                <span class="empty-icon">✧</span>
+                <h3>Your space is clear.</h3>
+                <p>Add your first task to get started.</p>
+            </div>
+        </section>
+
+        <section class="reminder panel">
+            <p class="eyebrow">A LITTLE REMINDER</p>
+            <h3>Make today meaningful.</h3>
+            <p class="muted">Small steps. Consistent progress.</p>
+        </section>
+
+        <footer>
+            <span>NOCTIS</span>
+            <span>YOUR SPACE. YOUR PACE.</span>
+        </footer>
+
+    </main>
+<section class="daily-notes">
+    <h2>Daily Notes</h2>
+    <p>Capture your thoughts for today.</p>
+
+    <textarea
+        id="dailyNotes"
+        placeholder="Write your notes here..."
+        rows="5"
+    ></textarea>
+
+    <p id="notesStatus">Notes are saved automatically.</p>
+</section>
+  <div id="splashScreen">
+    <img src="icons/noctis-icon.png" alt="Noctis">
+    <h1>NOCTIS</h1>
+    <p>YOUR SPACE. YOUR TIME.</p>
+  </div>
+</body>
+</html>

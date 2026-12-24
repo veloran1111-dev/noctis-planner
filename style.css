@@ -1,0 +1,421 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #090a12;
+    --panel: #121421;
+    --panel-light: #191c2d;
+    --text: #f4f3fa;
+    --muted: #85889e;
+    --accent: #a78bfa;
+    --border: #292b40;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: 720px;
+    margin: auto;
+    padding: 24px 20px 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.brand-icon {
+    color: var(--accent);
+    font-size: 26px;
+}
+
+.version {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    padding: 48px 0 30px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 8vw, 42px);
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 32px;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 22px 0 15px;
+}
+
+.progress-heading h2 {
+    font-size: 17px;
+}
+
+#progressPercent {
+    color: var(--accent);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: var(--panel-light);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #8064d9, #c4a8ff);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+}
+
+.task-symbol {
+    color: var(--accent);
+    font-size: 30px;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.task-form input {
+    min-width: 0;
+    flex: 1;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 15px;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.task-form input:focus {
+    border-color: var(--accent);
+}
+
+.task-form input::placeholder {
+    color: var(--muted);
+}
+
+.add-button {
+    background: var(--accent);
+    color: #100d1b;
+    border: none;
+    border-radius: 10px;
+    padding: 0 16px;
+    font-weight: 700;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.add-button:active {
+    transform: scale(0.96);
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.task-check {
+    width: 19px;
+    height: 19px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+}
+
+.task-title {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+}
+
+.task-item.completed .task-title {
+    color: var(--muted);
+    text-decoration: line-through;
+}
+
+.delete-button {
+    background: transparent;
+    color: #ed8194;
+    border: none;
+    font-size: 20px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 35px 15px;
+    background: var(--panel);
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+}
+
+.empty-icon {
+    color: var(--accent);
+    font-size: 30px;
+}
+
+.empty-state h3 {
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.reminder {
+    margin-top: 35px;
+}
+
+.reminder h3 {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    padding: 25px 0 10px;
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 400px) {
+    .app {
+        padding: 18px 14px;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .add-button {
+        padding: 14px;
+    }
+}
+
+/* =================================
+   NOCTIS — FUTURISTIC REDESIGN
+================================= */
+
+:root {
+  --bg: #090a12;
+  --panel: #141625;
+  --accent: #9875ff;
+  --text: #f3f0ff;
+  --muted: #9292a8;
+  --border: rgba(160, 130, 255, 0.16);
+}
+
+body {
+  background: var(--bg) !important;
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard,
+.panel,
+.task-container {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+h1, h2, h3 {
+  color: var(--text);
+  letter-spacing: 0.4px;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-weight: 600;
+}
+
+input, textarea {
+  background: #101220;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+input:focus, textarea:focus {
+  outline: 1px solid var(--accent);
+}
+
+.task {
+  background: #191b2c;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+.task-due-date {
+    color: #a995ff;
+    font-size: 11px;
+    margin-left: auto;
+    white-space: nowrap;
+}
+.daily-notes {
+    background: #141625;
+    border: 1px solid rgba(160, 130, 255, 0.16);
+    border-radius: 18px;
+    padding: 18px;
+    margin-top: 22px;
+}
+
+.daily-notes h2 {
+    color: #f3f0ff;
+}
+
+.daily-notes p {
+    color: #9292a8;
+    font-size: 13px;
+}
+
+.daily-notes textarea {
+    width: 100%;
+    box-sizing: border-box;
+    resize: vertical;
+    min-height: 110px;
+}
+
+#notesStatus {
+    color: #9875ff;
+    font-size: 11px;
+}
+#splashScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #09000f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.6s ease;
+}
+
+#splashScreen img {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#splashScreen h1 {
+    color: #b18aff;
+    letter-spacing: 8px;
+    margin-top: 22px;
+}
+
+#splashScreen p {
+    color: #9990aa;
+    font-size: 10px;
+    letter-spacing: 4px;
+}

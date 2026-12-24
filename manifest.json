@@ -1,0 +1,20 @@
+
+{
+  "name": "Noctis Planner",
+  "short_name": "Noctis",
+  "description": "Your personal productivity planner",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09000f",
+  "theme_color": "#090a12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/noctis-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
