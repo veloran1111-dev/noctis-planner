@@ -11,7 +11,7 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "./icons/noctis-icon.png",
+    "src": "./noctis-icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
